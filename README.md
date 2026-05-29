@@ -1,30 +1,59 @@
-### Hi there, I'm Spyros Kantarelis 👋
+# Spyros Kantarelis
 
-[![LinkedIn Follow](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/spyros-kantarelis/)
-[![Website](https://www.codewars.com/users/Kantarelis/badges/micro)](https://www.codewars.com/users/Kantarelis)
+**Software Engineer** · backend-first, full-stack-capable · physicist by training · Athens 🇬🇷
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/spyros-kantarelis/)
 
 
-## Data Engineer
+## What I do
 
-- Strong background in mathematics, programming, physics and problem solving - I have a strong preference in scientific projects 🔭 .
-- DevOps CI/CD: Automated unit & integration tests, ETL, application distribution.
-- Data Warehousing & Architecture.
-- Implementation of dashboards & small applications from backend to frontend.
-- Implementation of specialized scientific algorithms.
+Physicist by training, software engineer by profession. I build typed,
+tested, containerized services — backend-first, but comfortable across the
+stack and into data/ML. The scientific background is the edge: I like
+problems where the maths matters.
+
+- **Backend & APIs** — Python, FastAPI, PostgreSQL/TimescaleDB, async services,
+  task scheduling with Celery/RabbitMQ, secrets and observability done properly.
+- **Full-stack range** — React + TypeScript dashboards on top of the services I ship.
+- **Data & ML** — leakage-free feature pipelines, calibrated models, honest
+  evaluation on proper scoring rules — not vanity accuracy.
+- **DevOps / CI-CD** — static-analysis gates, unit & integration tests, ETL,
+  Docker, reproducible builds.
+- Currently working as a **Backend Engineer** 🔭.
 
 Feel free to check my
 [CV](https://drive.google.com/file/d/1FKV9FHFq2mVumpMuUKm8tmeL6xrKyjZr/view?usp=drive_link).
 
-### Languages and Tools:
+---
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="Python" width="26px" src="https://raw.githubusercontent.com/jmnote/z-icons/master/16x16/python.png" />
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
+### 🚀 Featured Projects
 
-<br />
+**[🌋 quake-feed](https://github.com/kantarelis/quake-feed)** — a real-time
+public earthquake service: the USGS feed is ingested into a TimescaleDB
+hypertable, exposed through a REST + Server-Sent-Events API, and plotted live
+on a React/Leaflet map. Containerized, secrets in Vault, fully observable.
+<br />`FastAPI · TimescaleDB · Celery/RabbitMQ · Vault · Prometheus/Grafana/Loki · React`
 
-<br />
+**[⚽ match-odds](https://github.com/kantarelis/match-odds)** — a probabilistic
+football match-outcome predictor: a leakage-free feature pipeline feeds
+calibrated models, evaluated on proper scoring rules and served behind a
+FastAPI endpoint with a small Streamlit demo.
+<br />`scikit-learn · XGBoost · pandas · FastAPI · Streamlit · Docker`
+
+---
+
+### 🧰 Languages and Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 ---
 
@@ -48,3 +77,7 @@ Feel free to check my
 <!-- PAPERS:END -->
 
 ---
+
+🧗 Top ~5% on [CodeWars](https://www.codewars.com/users/Kantarelis) (3 kyu) — algorithm practice on the side.
+
+[![CodeWars](https://www.codewars.com/users/Kantarelis/badges/micro)](https://www.codewars.com/users/Kantarelis)
