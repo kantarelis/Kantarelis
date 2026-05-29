@@ -22,7 +22,7 @@ problems where the maths matters.
 - Currently working as a **Backend Engineer** 🔭.
 
 Feel free to check my
-[CV](https://drive.google.com/file/d/1FKV9FHFq2mVumpMuUKm8tmeL6xrKyjZr/view?usp=drive_link).
+[CV](https://drive.google.com/file/d/1WC7J1lv2bvvRSWMmBfFzrYtAtO_jn-Aj/view?usp=sharing_link).
 
 ---
 
