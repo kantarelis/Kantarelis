@@ -74,10 +74,18 @@ FastAPI endpoint with a small Streamlit demo.
 
 ---
 
+### 🎓 Education
+
+- **MSc in Physics, specialisation in Materials Physics**, National and Kapodistrian University of Athens (2018–2020)
+- **MSc in Physics and Technological Applications**, National Technical University of Athens (2015–2017)
+- **BSc in Materials Science**, University of Patras (2010–2015)
+
 ### 📩 Certifications
 
 <!-- CERTIFICATES:START -->
-- [IBM Data Science Professional Certificate](https://coursera.org/verify/professionalcert/EZRMLQX3GKDU)
+- [IBM Data Science Professional Certificate](https://coursera.org/verify/professionalcert/EZRMLQX3GKDU), Coursera (2021)
+- IELTS, English language certificate
+- Certificate of Competency in English (ECCE), Michigan Language Assessment
 <!-- CERTIFICATES:END -->
 
 ---
