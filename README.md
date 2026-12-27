@@ -77,12 +77,7 @@ FastAPI endpoint with a small Streamlit demo.
 ### 📩 Certifications
 
 <!-- CERTIFICATES:START -->
-- [Certificate of Competency in English (ECCE)](https://drive.google.com/file/d/1H2e7wkrf9GK8BD6tBhF1mZbjLxNMDbx2/view?usp=sharing)
-- [Degree in Materials Science](https://drive.google.com/file/d/1uK1ze43ssleQ-a8vyzGtmvPcbaGqiutM/view?usp=sharing)
-- [Master in Physics and Technological Applications](https://drive.google.com/file/d/1NwS0i0Enr5fkTNjOH_z6qd6wS94cqXgy/view?usp=sharing)
-- [Master of Science in Physics (Materials Physics)](https://drive.google.com/file/d/16b3OVI9ykKHIXoXbkiZHEpd0UoKZS7DR/view?usp=sharing)
-- [IELTS Certificate in Test Report Form (IELTS)](https://drive.google.com/file/d/12MTJ2wuIE2MmB1Az2pGHiwgzlt9Tugqt/view?usp=sharing)
-- [IBM Data Science Professional Certificate](https://drive.google.com/file/d/1lcT9ENLHw0F69GLW4c0AXo_pVdtIeGaO/view?usp=sharing)
+- [IBM Data Science Professional Certificate](https://coursera.org/verify/professionalcert/EZRMLQX3GKDU)
 <!-- CERTIFICATES:END -->
 
 ---
